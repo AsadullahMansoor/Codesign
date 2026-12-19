@@ -1,0 +1,6 @@
+.tools/
+.vercel/
+node_modules/
+.env*
+README.md
+.git/
