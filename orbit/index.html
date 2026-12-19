@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Orbit · Motion poster studio</title>
+    <link rel="icon" href="/assets/mark.svg" />
+    <link rel="stylesheet" href="/base.css" />
+    <link rel="stylesheet" href="orbit.css" />
+  </head>
+  <body>
+    <header class="row">
+      <strong
+        ><svg
+          width="34"
+          height="34"
+          viewBox="0 0 40 40"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.5"
+        >
+          <ellipse
+            cx="20"
+            cy="20"
+            rx="18"
+            ry="9"
+            transform="rotate(40 20 20)"
+          />
+          <ellipse
+            cx="20"
+            cy="20"
+            rx="18"
+            ry="9"
+            transform="rotate(-40 20 20)"
+          /></svg
+        >Orbit Studio</strong
+      ><small>Motion poster editor</small><a href="/#work">← Portfolio</a>
+    </header>
+    <main>
+      <section class="viewer">
+        <div class="row">
+          <small>Artboard 01</small><small>1080 × 1350 px</small>
+        </div>
+        <canvas
+          width="1080"
+          height="1350"
+          aria-label="Live motion poster preview"
+        ></canvas>
+        <div class="row time">
+          <button id="play" aria-label="Pause">Ⅱ</button
+          ><input
+            aria-label="Playhead"
+            id="scrub"
+            type="range"
+            min="0"
+            max="240"
+            value="0"
+            list="ticks"
+          /><datalist id="ticks">
+            <option value="0"></option>
+            <option value="60"></option>
+            <option value="120"></option>
+            <option value="180"></option>
+            <option value="240"></option></datalist
+          ><output>0.00</output>
+        </div>
+      </section>
+      <aside>
+        <div class="row">
+          <h1>Compose</h1>
+          <button id="reset">Reset ↺</button>
+        </div>
+        <label
+          >Festival name<input
+            type="text"
+            id="name"
+            value="Orbit"
+            maxlength="30" /></label
+        ><label
+          >Date & venue<input
+            type="text"
+            id="venue"
+            value="19—21 SEP  /  LAHORE"
+            maxlength="45"
+        /></label>
+        <fieldset>
+          <legend>Geometry</legend>
+          <div class="row choices">
+            <button>Halo</button><button>Fold</button><button>Petal</button>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Paper</legend>
+          <div class="row colors"></div>
+        </fieldset>
+        <label class="row"
+          >Contours
+          <input type="range" id="count" min="6" max="48" value="26" /><output
+            >26</output
+          ></label
+        >
+        <label class="row"
+          >Loop
+          <input type="range" id="duration" min="2" max="16" value="8" /><output
+            >8s</output
+          ></label
+        >
+        <div class="row actions">
+          <button id="random">Shuffle ⤨</button
+          ><button id="download">Export PNG ↓</button>
+        </div>
+        <p role="status">Scrub to freeze a frame. Press Space to play.</p>
+      </aside>
+    </main>
+    <script src="orbit.js"></script>
+  </body>
+</html>

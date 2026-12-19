@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Phase Shift · Listening room</title>
+    <link rel="stylesheet" href="/base.css" />
+    <link rel="stylesheet" href="phase.css" />
+    <link rel="icon" href="/assets/cover.webp" />
+  </head>
+  <body>
+    <header class="row">
+      <strong
+        ><svg
+          viewBox="0 0 44 32"
+          width="40"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="3"
+        >
+          <path d="M1 17Q9 -9 18 17T36 17M8 17Q16 -9 25 17T43 17" /></svg
+        >Phase Shift</strong
+      ><small>Listening room &nbsp; / &nbsp; Vol. 01</small
+      ><a href="/#work">← Portfolio</a>
+    </header>
+    <main>
+      <figure>
+        <div id="sleeve">
+          <img
+            src="/assets/cover.webp"
+            alt="A pale moon over violet mountains reflected in a still lake"
+          />
+          <div class="print">
+            <div>Phase<br />Shift</div>
+            <small>AM—01<br />STEREO</small>
+          </div>
+        </div>
+        <div class="disc"></div>
+      </figure>
+      <section>
+        <div class="row meta">
+          <small id="scene">01 / 03</small
+          ><small id="status" role="status">Ready to play</small>
+        </div>
+        <h1>Afterglow</h1>
+        <p>Asadullah Mansoor &nbsp;·&nbsp; Ambient studies</p>
+        <div class="wave">
+          <canvas width="1100" height="128"></canvas
+          ><input
+            id="seek"
+            type="range"
+            min="0"
+            max="236"
+            aria-label="Playback position"
+            value="0"
+          />
+        </div>
+        <div class="row mono"><time>0:00</time><time>3:56</time></div>
+        <div class="row transport">
+          <button id="prev" aria-label="Previous piece">❙◀</button
+          ><button id="back" aria-label="Back ten seconds">−10s</button
+          ><button id="play" aria-label="Play">▶</button
+          ><button id="skip" aria-label="Forward ten seconds">+10s</button
+          ><button id="next" aria-label="Next piece">▶❙</button>
+        </div>
+        <div class="mixer">
+          <div class="row">
+            <h2>Mix layers</h2>
+            <button id="reset">Reset mix</button>
+          </div>
+          <label>Drift<input type="range" value="60" /><output></output></label
+          ><label>Pulse<input type="range" value="38" /><output></output></label
+          ><label
+            >Chimes<input type="range" value="52" /><output></output
+          ></label>
+        </div>
+        <small id="save"></small>
+      </section>
+    </main>
+    <script src="audio.js"></script>
+  </body>
+</html>

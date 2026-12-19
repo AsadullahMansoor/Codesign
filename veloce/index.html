@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Veloce Night Run — 10K pace planner</title>
+    <link rel="stylesheet" href="/base.css" />
+    <link rel="stylesheet" href="race.css" />
+    <link rel="icon" href="/assets/mark.svg" />
+  </head>
+  <body>
+    <header class="row">
+      <strong><i>///</i> VELOCE</strong
+      ><small>Race planning concept &nbsp; / &nbsp; Lahore</small
+      ><a href="/#work">← Portfolio</a>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="intro">
+          <small>18 OCT &nbsp; / &nbsp; 21:00 &nbsp; / &nbsp; LAHORE</small>
+          <h1>Night<br />Run<span> 10K</span></h1>
+          <a href="#plan">Plan my race ↓</a>
+        </div>
+        <img
+          src="/assets/veloce.webp"
+          alt="Veloce runner in orange streaks of light"
+        />
+      </section>
+      <div class="band">
+        10 KM <span>✳</span> ONE LOOP <span>✳</span> AFTER DARK
+        <span>✳</span> 18 OCT <span>✳</span> LAHORE
+      </div>
+      <section id="plan">
+        <div class="row title">
+          <h2>Race planner</h2>
+          <small>01 / Timing</small>
+        </div>
+        <p>
+          Model your splits and the trip home. The course and transit times are
+          illustrative. Set your own values below.
+        </p>
+        <div class="layout">
+          <div>
+            <label class="row pace"
+              >Target pace <output id="speed">5:30 /km</output></label
+            >
+            <input
+              id="pace"
+              type="range"
+              min="180"
+              max="720"
+              value="330"
+              step="5"
+              aria-label="Pace per kilometre"
+            />
+            <div class="row mono"><span>3:00</span><span>12:00</span></div>
+            <div class="fields">
+              <label
+                >Start time<input
+                  id="start"
+                  type="time"
+                  value="21:00"
+                  required /></label
+              ><label
+                >Last train<input id="train" type="time" value="22:30" required
+              /></label>
+              <label
+                >Walk to station<select id="walk">
+                  <option>5 min</option>
+                  <option>10 min</option>
+                  <option selected>15 min</option>
+                  <option>20 min</option>
+                  <option>30 min</option>
+                </select></label
+              >
+              <label
+                >Race strategy<select id="strategy">
+                  <option>Even pace</option>
+                  <option>Faster finish</option>
+                  <option>Faster start</option>
+                </select></label
+              >
+            </div>
+            <p>
+              Times before 06:00 count as the following morning for evening
+              starts. The walk starts at the finish line.
+            </p>
+            <div class="actions row">
+              <button id="copy">Copy plan ↗</button
+              ><button id="download">Download .txt ↓</button>
+            </div>
+            <p role="status"></p>
+          </div>
+          <article aria-live="polite">
+            <small>Projected finish</small>
+            <div id="finish"></div>
+            <div class="row"><span>10K time</span><b id="duration"></b></div>
+            <div class="row"><span>At station</span><b id="arrival"></b></div>
+            <div id="buffer"></div>
+          </article>
+        </div>
+        <div class="row title">
+          <h2>Split sheet</h2>
+          <small>02 / Course</small>
+        </div>
+        <p>
+          A faster finish adds 10 seconds per kilometre to the first half and
+          takes them off the second. Your total stays the same.
+        </p>
+        <div class="sheet">
+          <div class="row">
+            <span>KM</span><span>Section</span><span>Light</span
+            ><span>Pace</span><span>Elapsed</span>
+          </div>
+          <div id="splits"></div>
+        </div>
+      </section>
+    </main>
+    <footer class="row">
+      <strong>VELOCE / 10K</strong><a href="#plan">Edit plan ↑</a>
+    </footer>
+    <script src="race.js"></script>
+  </body>
+</html>

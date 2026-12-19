@@ -1,36 +1,184 @@
 <!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Codesign™ — Asadullah Mansoor · Visual Designer & Art Director</title>
-<meta name="description" content="Asadullah Mansoor’s portfolio of product interfaces, visual identities, motion experiments and design critiques.">
-<link rel="icon" href="assets/mark.svg"><link rel="preload" href="assets/inter.woff2" as="font" crossorigin><link rel="stylesheet" href="style.css">
-</head><body id="top">
-<header><a class="brand" href="#top"><img src="assets/mark.svg" alt="">Codesign<sup>™</sup></a>
-<nav><a href="#work">Work</a><a href="#lab">Critique lab</a><a href="#about">About</a></nav>
-<a href="#contact" class="pill">Let’s talk <span>↗</span></a></header>
-<main>
-<section class="hero">
-<div class="intro"><small><i></i> Available for work</small>
-<h1>Asadullah<br>Mansoor<em>.</em></h1>
-<p>Visual Designer &amp; Art Director</p>
-<div class="actions"><a class="pill green" href="#work">View work <span>↓</span></a><button id="play"><b>▶</b> Play showreel</button></div></div>
-<div class="stage">
-<div class="art"><img src="assets/knot.webp" alt="Polished chrome knot with acid green reflections"></div>
-<div class="controls"><button aria-label="Previous artwork" id="prev">←</button><small id="figure">01 / 03</small><button aria-label="Next artwork" id="next">→</button></div>
-</div></section>
-<section id="work"><div class="heading"><h2>Selected work<em>.</em></h2><div class="filters"><button class="active">All</button><button>UI/UX</button><button>Graphics</button><button>Motion</button></div></div>
-<div class="grid"></div></section>
-<section id="lab"><small>01 — Design evaluation</small><h2>Critique lab<em>.</em></h2>
-<p class="lead">Does the design deliver on the brief? Compare each draft with its revision, then inspect the decisions behind it.</p>
-<div class="filters" id="tabs"><button class="active">Campaign</button><button>Player</button><button>Motion</button></div>
-<div class="review"><div><div id="compare"></div><div class="labels">Draft <span>Drag to compare</span> Revision</div></div>
-<article id="notes"></article></div><div id="score"><h3>Review the revision</h3><p>Check each requirement the revision meets. A complete score means the piece is ready for a final format check.</p><div id="criteria"></div><output id="total" aria-live="polite"></output></div></section>
-<section id="about"><small>02 — About</small><h2>Asadullah Mansoor<em>.</em></h2>
-<div class="review"><div><p class="lead">I’m a visual designer and art director based in Lahore, Pakistan. My work spans brand identities, product interfaces and motion systems.</p><p>Computer Science · FAST–NUCES, Lahore<br>Class of 2028 (expected)</p>
-<div class="stats"><div>200+<p>Clients worldwide</p></div><div>$500K<p>Earned in the last 3 years</p></div></div></div>
-<div><h3>How do you approach a new brief?</h3><p>I rely on three habits. I write picture descriptions before looking for images, organize references by problems rather than visual styles, and set a stopping rule before starting each design.</p><p>For a race poster, my picture description might read “a runner breaking through the right edge, leaving a quiet strip for the date.” I file examples under problems like reading at speed. I stop when the event, date and distance are legible at phone size and the sponsor marks have room to breathe.</p></div></div></section>
-</main>
-<footer id="contact"><small><i></i> Available for work</small><h2>Let’s talk<em>.</em></h2><a href="mailto:au97888@gmail.com" class="pill green">au97888@gmail.com ↗</a><div class="bottom"><a href="https://github.com/AsadullahMansoor">GitHub ↗</a><a href="https://www.linkedin.com/in/asadullah-mansoor-368871432/">LinkedIn ↗</a><a href="#top">Back to top ↑</a></div></footer>
-<dialog><button id="close" aria-label="Close">×</button><div id="content"></div></dialog>
-<script src="app.js"></script></body></html>
-
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>
+      Codesign™ — Asadullah Mansoor · Visual Designer & Art Director
+    </title>
+    <meta property="og:title" content="Asadullah Mansoor — Codesign" />
+    <meta
+      property="og:description"
+      content="Explore three live projects in sound, race planning and kinetic typography."
+    />
+    <meta
+      property="og:image"
+      content="https://codesign-asadullah.vercel.app/assets/phase-live.webp"
+    />
+    <meta
+      name="description"
+      content="Asadullah Mansoor’s portfolio of product interfaces, visual identities, motion experiments and design critiques."
+    />
+    <link rel="icon" href="assets/mark.svg" />
+    <link rel="preload" href="assets/inter.woff2" as="font" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="portfolio.css" />
+  </head>
+  <body id="top">
+    <header>
+      <a class="brand" href="#top"
+        ><img src="assets/mark.svg" alt="" />Codesign<sup>™</sup></a
+      >
+      <nav>
+        <a href="#work">Work</a><a href="#lab">Critique lab</a
+        ><a href="#about">About</a>
+      </nav>
+      <a href="#contact" class="pill">Let’s talk <span>↗</span></a>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="intro">
+          <small><i></i> Available for work</small>
+          <h1>Asadullah<br />Mansoor<em>.</em></h1>
+          <p>Visual Designer &amp; Art Director</p>
+          <div class="subline">
+            I build interfaces, identities and motion systems. Explore three
+            working projects and the decisions behind them.
+          </div>
+          <div class="actions">
+            <a class="pill green" href="#work">Explore work <span>↓</span></a
+            ><button id="play">
+              <b>▶</b> Showreel <span class="secs">0:18</span>
+            </button>
+          </div>
+        </div>
+        <div class="stage">
+          <div class="art">
+            <img
+              fetchpriority="high"
+              src="assets/knot.webp"
+              alt="Polished chrome knot with acid green reflections"
+            />
+          </div>
+          <div class="controls">
+            <button aria-label="Previous artwork" id="prev">←</button
+            ><small id="figure">01 / 03</small
+            ><button aria-label="Next artwork" id="next">→</button>
+          </div>
+        </div>
+      </section>
+      <section id="work">
+        <div class="heading">
+          <h2>Selected work<em>.</em></h2>
+          <div class="filters">
+            <button class="active">All</button><button>UI/UX</button
+            ><button>Graphics</button><button>Motion</button>
+          </div>
+        </div>
+        <div class="grid"></div>
+        <div class="footnote">
+          Independent concept projects &nbsp; / &nbsp; Design, direction &amp;
+          development
+        </div>
+      </section>
+      <section id="lab">
+        <small>01 — Design evaluation</small>
+        <h2>Critique lab<em>.</em></h2>
+        <p class="lead">
+          Does the design deliver on the brief? Drag the divider to compare
+          versions. Open each finding to see what changed and why.
+        </p>
+        <div class="filters" id="tabs">
+          <button class="active">Campaign</button><button>Player</button
+          ><button>Motion</button>
+        </div>
+        <div class="review">
+          <div>
+            <div id="compare"></div>
+            <div class="labels">
+              Draft <span>Drag to compare</span> Revision
+            </div>
+          </div>
+          <article id="notes"></article>
+        </div>
+        <div id="score">
+          <h3>Review the revision</h3>
+          <p>
+            Check each requirement the revision meets. A complete score means
+            the piece is ready for a final format check.
+          </p>
+          <div id="criteria"></div>
+          <label for="comment">Review notes</label
+          ><textarea
+            id="comment"
+            rows="3"
+            placeholder="Which detail would you change next?"
+          ></textarea
+          ><output id="total" aria-live="polite"></output
+          ><button class="pill" id="export">Export review ↓</button>
+        </div>
+      </section>
+      <section id="about">
+        <small>02 — About</small>
+        <h2>Asadullah Mansoor<em>.</em></h2>
+        <div class="review">
+          <div>
+            <p class="lead">
+              I’m a visual designer and art director based in Lahore, Pakistan.
+              My work spans brand identities, product interfaces and motion
+              systems.
+            </p>
+            <p>
+              Computer Science · FAST–NUCES, Lahore<br />Class of 2028
+              (expected)
+            </p>
+            <div class="stats">
+              <div>
+                200+
+                <p>Clients worldwide</p>
+              </div>
+              <div>
+                $500K
+                <p>Earned in the last 3 years</p>
+              </div>
+            </div>
+          </div>
+          <div>
+            <h3>How do you approach a new brief?</h3>
+            <p>
+              I rely on three habits. I write picture descriptions before
+              looking for images, organize references by problems rather than
+              visual styles, and set a stopping rule before starting each
+              design.
+            </p>
+            <p>
+              For a race poster, my picture description might read “a runner
+              breaking through the right edge, leaving a quiet strip for the
+              date.” I file examples under problems like reading at speed. I
+              stop when the event, date and distance are legible at phone size
+              and the sponsor marks have room to breathe.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer id="contact">
+      <small><i></i> Available for work</small>
+      <h2>Let’s talk<em>.</em></h2>
+      <a href="mailto:au97888@gmail.com" class="pill green"
+        >au97888@gmail.com ↗</a
+      >
+      <div class="bottom">
+        <a href="https://github.com/AsadullahMansoor">GitHub ↗</a
+        ><a href="https://www.linkedin.com/in/asadullah-mansoor-368871432/"
+          >LinkedIn ↗</a
+        ><a href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+    <dialog aria-label="Project viewer">
+      <button id="close" aria-label="Close">×</button>
+      <div id="content"></div>
+    </dialog>
+    <script src="app.js"></script>
+  </body>
+</html>

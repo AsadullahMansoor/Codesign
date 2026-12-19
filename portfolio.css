@@ -1,0 +1,198 @@
+.subline {
+  font-size: 16px;
+  line-height: 1.55;
+  color: #aaa;
+  max-width: 430px;
+  margin-top: 13px;
+  text-wrap: pretty;
+}
+.hero {
+  min-height: clamp(600px, 45vw, 785px);
+}
+.secs {
+  color: #aaa;
+  font-size: 12px;
+}
+.cover,
+.shot {
+  display: block;
+  width: 100%;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+}
+.card .visual {
+  aspect-ratio: 1.5;
+}
+.card small {
+  margin-top: 22px;
+  font-size: 11px;
+}
+.card h3 {
+  font-size: 32px;
+  letter-spacing: -0.055em;
+  margin: 12px 0 6px;
+}
+.card p {
+  max-width: 350px;
+  font-size: 16px;
+  margin: 0 0 22px;
+}
+.launch,
+.caselead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: auto;
+  font-size: 14px;
+}
+.launch .green,
+.caselead .green {
+  padding: 10px 18px;
+  gap: 10px;
+  white-space: nowrap;
+}
+.launch .green {
+  background: #222;
+  color: white;
+}
+.launch .green:hover {
+  background: var(--lime);
+  color: black;
+}
+.footnote {
+  font-size: 13px;
+  color: #999;
+  margin-top: 42px;
+}
+.caselead {
+  margin-bottom: 26px;
+}
+.caselead .pill {
+  margin: 0;
+}
+.caselead p {
+  max-width: 380px;
+  font-size: 17px;
+}
+.shot {
+  border-radius: 10px;
+}
+dialog {
+  width: min(94vw, 880px);
+  padding: 32px;
+}
+dialog h3 {
+  margin: 30px 0 12px;
+}
+dialog p {
+  color: #c1c1c1;
+}
+dialog p + p {
+  margin-top: 14px;
+}
+.exercise {
+  padding: 24px;
+  background: #1e1e1e;
+  border-radius: 12px;
+  margin-top: 24px;
+}
+.exercise small {
+  color: var(--lime);
+  margin: 0 0 12px;
+}
+#screen .launch {
+  margin-top: 15px;
+}
+#screen .launch > * {
+  margin: 0;
+}
+#screen .visual {
+  animation: open 0.35s ease-out;
+}
+#screen img {
+  transition: transform 0.1s linear;
+}
+@keyframes open {
+  from {
+    opacity: 0.25;
+    translate: 0 8px;
+  }
+}
+#comment {
+  display: block;
+  background: #111;
+  color: white;
+  border: 1px solid #414141;
+  padding: 15px;
+  width: 100%;
+  font: inherit;
+  resize: vertical;
+  border-radius: 9px;
+  margin: 10px 0 20px;
+}
+#export {
+  margin-top: 20px;
+}
+@media (max-width: 1050px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+    row-gap: 44px;
+  }
+  .subline {
+    font-size: 14px;
+    max-width: 90%;
+  }
+  .hero {
+    min-height: 530px;
+  }
+}
+@media (max-width: 720px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .subline {
+    max-width: none;
+  }
+  .intro {
+    min-width: 0;
+  }
+  .actions {
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+  .actions .green {
+    padding: 12px 16px;
+  }
+  .secs {
+    display: none;
+  }
+  .hero .stage {
+    height: 76vw;
+  }
+  .caselead {
+    align-items: start;
+    flex-direction: column;
+  }
+  dialog {
+    padding: 16px;
+  }
+  .card h3 {
+    font-size: 28px;
+  }
+  #screen .launch h3 {
+    font-size: 18px;
+  }
+  .launch .green {
+    padding: 9px 13px;
+    font-size: 13px;
+  }
+  #score {
+    padding: 18px;
+  }
+  .controls {
+    bottom: -6px;
+  }
+}
